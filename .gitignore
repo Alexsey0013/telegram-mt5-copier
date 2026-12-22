@@ -1,0 +1,24 @@
+# личные данные: не публиковать
+config.yaml
+config.yaml.*
+*.session
+*.session-journal
+*.sqlite
+*.sqlite-*
+*.log
+*.log.*
+.env
+
+# сборка
+*.exe
+*.spec
+build/
+dist/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
